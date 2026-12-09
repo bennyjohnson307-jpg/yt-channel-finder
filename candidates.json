@@ -603,5 +603,10 @@
     "title": "TRY ON HAUL 2.0",
     "streak": 0,
     "last_check": null
+  },
+  "@Tryonhaul-z1s": {
+    "title": "Try On Haul",
+    "streak": 0,
+    "last_check": null
   }
 }
