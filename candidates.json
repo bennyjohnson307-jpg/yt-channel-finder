@@ -608,5 +608,10 @@
     "title": "Try On Haul",
     "streak": 0,
     "last_check": null
+  },
+  "@ArielTryOnHaul": {
+    "title": "Ariel Try On Haul",
+    "streak": 0,
+    "last_check": null
   }
 }
