@@ -648,5 +648,10 @@
     "title": "Ember Sky - Try on Haul",
     "streak": 0,
     "last_check": null
+  },
+  "@MischaNgelTryonhaul": {
+    "title": "MischaNgel Try on haul",
+    "streak": 0,
+    "last_check": null
   }
 }
